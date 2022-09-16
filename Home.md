@@ -1,4 +1,4 @@
-### Welcome to the Soundcloud-API-Project wiki!
+# Welcome to the Soundcloud-API-Project wiki!
 
 ## [API Documentation](https://github.com/Bpost129/Soundcloud-API-Project/wiki/API-Documentation)
 API routes used to interact with the database.
