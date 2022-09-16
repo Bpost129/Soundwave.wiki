@@ -9,11 +9,11 @@ Schema of the SQlite3 database.
 ## [Feature List](https://github.com/Bpost129/Soundcloud-API-Project/wiki/Feature-List)
 Details on the app features.
 
+## [Redux Store Shape](https://github.com/Bpost129/Soundcloud-API-Project/wiki/Redux-Store-Shape)
+Pseudo code for the Redux store state.
 
-redux state shape --
 
-
-
+-------------------------------------------------------
 
 
 Clone: Soundcloud
