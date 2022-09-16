@@ -1,5 +1,5 @@
 ## Redux Store
-
+```
 store = {
   session: {},
   allSongs: {
@@ -32,3 +32,4 @@ store = {
     },
   },
 };
+```
