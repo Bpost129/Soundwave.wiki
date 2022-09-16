@@ -20,7 +20,7 @@ Clone: Soundcloud
 
 Project Name: Soundwave
 
-Features: Songs, Comments, Playlists
+Features: Songs, Comments
 
 [Scorecard address](https://docs.google.com/spreadsheets/d/111jj0oz2W0hAEJllXRf9ackZD2RIJicKSmifBQ14U9Q/edit?usp=sharing)
 
