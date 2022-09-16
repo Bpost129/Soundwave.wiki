@@ -1,6 +1,9 @@
-api info from mod 4 -- x
+## [API Documentation](https://github.com/Bpost129/Soundcloud-API-Project/tree/main/backend#readme)
+API routes used to interact with the database.
 
-features list -- x
+## [Database Schema](https://user-images.githubusercontent.com/54043400/187316270-6f354ed6-9b86-414b-be93-0bf7a32ebd03.png)
+Schema of the SQlite3 database
+
 
 redux state shape --
 
