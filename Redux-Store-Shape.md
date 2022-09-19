@@ -23,13 +23,11 @@ store = {
     },
     optionalOrderedList: [],
   },
-  userComments: {
-    [commentId]: {
-      commentData,
-      Song: {
-        songData,
-      },
+  allPlaylists: {
+    [playlistId]: {
+      playlistData,
     },
+    optionalOrderedList: [],
   },
 };
 ```
