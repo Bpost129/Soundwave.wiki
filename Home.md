@@ -12,18 +12,3 @@ Details on the app features.
 ## [Redux Store Shape](https://github.com/Bpost129/Soundwave/wiki/Redux-Store-Shape)
 Pseudo code for the Redux store state.
 
-
--------------------------------------------------------
-
-
-Clone: Soundcloud
-
-Project Name: Soundwave
-
-Features: Songs, Comments
-
-[Scorecard address](https://docs.google.com/spreadsheets/d/12DImyTDgcFltPOAqzHOtw3m8q48FMjZ7WnivwhamigQ/edit#gid=1712141062)
-
-[Github address](https://github.com/Bpost129/Soundwave)
-
-[Live site address](https://soundwave-proj.herokuapp.com/)
