@@ -22,7 +22,7 @@ Project Name: Soundwave
 
 Features: Songs, Comments
 
-[Scorecard address](https://docs.google.com/spreadsheets/d/111jj0oz2W0hAEJllXRf9ackZD2RIJicKSmifBQ14U9Q/edit?usp=sharing)
+[Scorecard address](https://docs.google.com/spreadsheets/d/12DImyTDgcFltPOAqzHOtw3m8q48FMjZ7WnivwhamigQ/edit#gid=1712141062)
 
 [Github address](https://github.com/Bpost129/Soundwave)
 
