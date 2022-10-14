@@ -24,6 +24,6 @@ Features: Songs, Comments
 
 [Scorecard address](https://docs.google.com/spreadsheets/d/111jj0oz2W0hAEJllXRf9ackZD2RIJicKSmifBQ14U9Q/edit?usp=sharing)
 
-[Github address](https://github.com/Bpost129/Soundcloud-API-Project)
+[Github address](https://github.com/Bpost129/Soundwave)
 
-[Live site address](https://soundcloud-backend.herokuapp.com/)
+[Live site address](https://git.heroku.com/soundwave-proj.git)
