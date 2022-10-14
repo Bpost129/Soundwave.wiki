@@ -26,4 +26,4 @@ Features: Songs, Comments
 
 [Github address](https://github.com/Bpost129/Soundwave)
 
-[Live site address](https://git.heroku.com/soundwave-proj.git)
+[Live site address](https://soundwave-proj.herokuapp.com/)
