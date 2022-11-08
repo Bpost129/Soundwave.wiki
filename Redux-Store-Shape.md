@@ -2,19 +2,19 @@
 ```
 store = {
   session: {},
-  allSongs: {
+  songs: {
     [songId]: {
       songData,
     },
     optionalOrderedList: [],
-  },
-  singleSong: {
-    songData,
-    User: {
-      userData,
+    singleSong: {
+      songData,
+      User: {
+        userData,
+      },
     },
   },
-  songComments: {
+  comments: {
     [commentId]: {
       commentData,
       User: {
@@ -23,7 +23,7 @@ store = {
     },
     optionalOrderedList: [],
   },
-  allPlaylists: {
+  playlists: {
     [playlistId]: {
       playlistData,
     },
